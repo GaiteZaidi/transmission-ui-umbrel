@@ -10,7 +10,6 @@ server {
   proxy_redirect http://transmission_server_1:9091/ /;
   proxy_redirect http://gluetun_nordvpn:9091/ /;
   proxy_redirect http://transmission_vpn_1:9091/ /;
-  proxy_redirect http://10.21.0.3:9091/ /;
   proxy_redirect http://localhost:9091/ /;
   proxy_redirect http://127.0.0.1:9091/ /;
 
