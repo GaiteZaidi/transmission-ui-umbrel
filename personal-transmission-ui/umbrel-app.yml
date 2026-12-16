@@ -1,0 +1,22 @@
+manifestVersion: 1
+id: personal-transmission-ui
+storage:
+  dataRoot: data
+category: media
+name: Transmission UI
+version: 1.0.0
+tagline: Web UI de Transmission derrière le VPN
+description: >-
+  Petit reverse proxy qui expose l'interface web de Transmission
+  derrière le login Umbrel. Les téléchargements continuent de passer
+  par le conteneur Transmission route par le VPN.
+releaseNotes: ""
+developer: Local
+website: ""
+repo: ""
+support: ""
+port: 3456
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+gallery: []
