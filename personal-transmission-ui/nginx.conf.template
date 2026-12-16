@@ -1,0 +1,20 @@
+server {
+  listen 80;
+  client_max_body_size 0;
+
+  proxy_http_version 1.1;
+  proxy_set_header Connection "";
+  proxy_read_timeout 3600;
+  proxy_send_timeout 3600;
+
+  proxy_redirect http://transmission_server_1:9091/ /;
+  proxy_redirect http://gluetun_nordvpn:9091/ /;
+  proxy_redirect http://transmission_vpn_1:9091/ /;
+  proxy_redirect http://10.21.0.3:9091/ /;
+  proxy_redirect http://localhost:9091/ /;
+  proxy_redirect http://127.0.0.1:9091/ /;
+
+  location / {
+    proxy_pass http://transmission_server_1:9091;
+  }
+}
